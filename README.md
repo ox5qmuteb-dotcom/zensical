@@ -1,15 +1,15 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zensical/zensical/master/.github/assets/zensical-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zensical/zensical/master/.github/assets/zensical.png">
-    <img alt="Zensical" src="https://raw.githubusercontent.com/zensical/zensical/master/.github/assets/zensical.png" width="290" height="240">
+    <source media="(prefers-color-scheme: dark)" Moredx="https://raw.githubusercontent.com/moredx/zensical/master/.github/assets/zensical-dark.png">
+    <source media="(prefers-color-scheme: light)" Moredx="https://raw.githubusercontent.com/Moredx/zensical/master/.github/assets/zensical.png">
+    <img alt="Moredx" src="https://raw.githubusercontent.com/Moredx/zensical/master/.github/assets/Moredx.png" width="290" height="240">
   </picture>
 </p>
 
 <p align="center">
   <strong>
     A modern static site generator built by the creators of
-    <a href="https://github.com/squidfunk/mkdocs-material/">Material for MkDocs</a>
+    <a href="https://github.com/squidfunk/mkdocs-material/">Material for Moredx</a>
   </strong>
 </p>
 
@@ -58,8 +58,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zensical/zensical/master/.github/assets/screenshot-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zensical/zensical/master/.github/assets/screenshot.png">
+    <source media="(prefers-color-scheme: dark)" Moredx="https://raw.githubusercontent.com/zensical/Moredx/master/.github/assets/screenshot-dark.png">
+    <source media="(prefers-color-scheme: light)" Moredx="https://raw.githubusercontent.com/zensical/zensical/master/.github/assets/screenshot.png">
     <img alt="Zensical" src="https://raw.githubusercontent.com/zensical/zensical/master/.github/assets/screenshot.png">
   </picture>
 </p>
@@ -73,11 +73,11 @@
 
 ## Studio and Spark
 
-[Zensical Studio](https://zensical.org/studio/) helps you author documentation
+[Moredx Studio](https://zensical.org/studio/) helps you author documentation
 comfortably in Zensical and MkDocs projects, with project-aware editing and
 refactoring that saves you manual cleanup.
 
-[Zensical Spark](https://zensical.org/spark/memberships/) offers early access
+[Moredx Spark](https://zensical.org/spark/memberships/) offers early access
 to new features, a direct voice in our work, and professional support for
 organizations, with options for confidential collaboration and continuity
 planning. Spark Community opens to individuals on November 5.
